@@ -521,7 +521,37 @@ input,select,textarea,button{font-family:inherit}
 .nav-links a{white-space:nowrap}@media (min-width:1301px){.nav-links{gap:clamp(12px,1.2vw,18px)!important}.nav-links a{font-size:10.5px!important;letter-spacing:.05em!important}}@media (min-width:651px) and (max-width:1300px){.menu-btn{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;width:100%;background:#171717;padding:25px 40px;flex-direction:column;align-items:flex-start;gap:18px!important}.nav-links.open{display:flex}}
 .ph-sx .ph-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .ph-sx .ph-fx{background:radial-gradient(ellipse 55% 60% at 72% 60%,rgba(59,134,214,.12),transparent 70%)}
-</style><style>.lg-vid{margin:0 0 22px;padding:14px;border:1px solid rgba(0,0,0,.08);background:#fafafa}.lg-vid>b{display:block;font-size:15px;margin-bottom:4px}.lg-vid>p{margin:0 0 12px;font-size:13px;opacity:.7}.lg-vrow{display:flex;gap:12px;overflow-x:auto;padding-bottom:4px}.lg-vrow figure{margin:0;flex:0 0 auto}.lg-vrow video{height:380px;max-width:80vw;background:#000;display:block}.lg-vrow figcaption{font-size:12.5px;margin-top:6px;opacity:.8;max-width:300px}@media(max-width:600px){.lg-vrow video{height:auto;width:78vw;max-height:65vh;object-fit:cover}}</style></head>
+</style><style>.lg-vid{margin:0 0 22px;padding:14px;border:1px solid rgba(0,0,0,.08);background:#fafafa}.lg-vid>b{display:block;font-size:15px;margin-bottom:4px}.lg-vid>p{margin:0 0 12px;font-size:13px;opacity:.7}.lg-vrow{display:flex;gap:12px;overflow-x:auto;padding-bottom:4px}.lg-vrow figure{margin:0;flex:0 0 auto}.lg-vrow video{height:380px;max-width:80vw;background:#000;display:block}.lg-vrow figcaption{font-size:12.5px;margin-top:6px;opacity:.8;max-width:300px}@media(max-width:600px){.lg-vrow video{height:auto;width:78vw;max-height:65vh;object-fit:cover}}
+/* ===== Home refresh (12/2026): smaller type, cleaner rhythm ===== */
+.hero{min-height:620px;height:84vh;max-height:820px}
+.hero-bg{background:linear-gradient(90deg,rgba(9,11,14,.9) 0%,rgba(9,11,14,.66) 42%,rgba(9,11,14,.18) 100%),linear-gradient(0deg,rgba(9,11,14,.55) 0%,rgba(9,11,14,0) 35%),var(--hero)}
+.hero .hero-content h1{font:500 clamp(34px,4.3vw,58px)/1.14 Manrope,"Be Vietnam Pro","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em;max-width:760px;margin:22px 0 22px}
+.hero .hero-copy{font-size:15px;line-height:1.75;max-width:500px;color:#ffffffd0}
+.hero .hero-actions{margin-top:32px}
+.section{padding:96px 0}
+.section-head h2,.intro h2{font:500 clamp(28px,3vw,40px)/1.22 Manrope,"Be Vietnam Pro","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em}
+.intro h2{margin:14px 0 20px;max-width:600px}
+.intro-grid{gap:80px}
+.intro-visual{height:460px}
+.sx .sx-item{padding:15px 0 17px}
+.sx .sx-tt b{font-size:clamp(20px,1.75vw,25px);letter-spacing:-.025em}
+.sx .sx-tt small{margin-top:4px;font-size:11.5px}
+.sx{align-items:start}.sx .sx-stage{position:sticky;top:110px}
+@media(max-width:760px){
+ .hero{min-height:560px;height:auto;padding:120px 0 72px}
+ .hero-bg{background:linear-gradient(0deg,rgba(9,11,14,.92) 0%,rgba(9,11,14,.7) 55%,rgba(9,11,14,.45) 100%),var(--hero)}
+ .hero .hero-content{padding-top:0}
+ .hero .hero-content h1{font-size:32px;line-height:1.2;margin:18px 0}
+ .hero .hero-copy{font-size:14px}
+ .hero-kicker{font-size:9.5px;letter-spacing:.18em}.hero-kicker:before{display:none}
+ .hero .hero-actions{gap:10px}.hero .hero-actions .btn{flex:1 1 100%;justify-content:center}
+ .section{padding:68px 0}
+ .section-head h2,.intro h2{font-size:27px}
+ .intro-visual{height:300px}
+ .sx .sx-item{padding:18px 0}
+ .sx .sx-tt b,.sx .sx-item.on .sx-tt b{font-size:21px}
+}
+</style></head>
 <body>
 <header>
   <div class="wrap nav">
